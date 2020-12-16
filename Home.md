@@ -214,3 +214,13 @@ $$ \begin{aligned}
 \end{aligned} $$
 
 are applied.  The eigenstates of this system can therefore be found by diagonalizing the Hamiltonian operator, where the eigenvalues are the energies and the eigenvectors are the wavefunctions.
+
+
+## References
+
+1. Malte Huck. “Optical and Electrical Properties of Single Self-Assembled Quantum Dots in Lateral Electric Fields”. PhD thesis. Technische Universitat Munchen, 2010.
+
+2. Pero. Quantum Mechanics with the Python. Helentronica. https://helentronica.com/2014/09/04/quantum-mechanics-with-the-python/. Sept. 2014.
+
+3. Benjamin Obi Tayo. Finite Difference Solution of the Schrodinger Equation. Medium. https://medium.com/modern-physics/finite-difference-solution-of-the-schrodinger-equation- c49039d161a8. Apr.
+2018.
